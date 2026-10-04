@@ -1,64 +1,40 @@
 # Salih Camcı
 
-Software Engineering graduate and incoming MSc Data Science student at the University of Basel, building data-intensive backend systems, applied AI products, and reproducible research software.
+Backend Engineer — Reliable AI & Data Systems · Basel, Switzerland
+MSc Data Science student, University of Basel
 
-## Flagship Projects
+I build backends where failure is explicit: workflows that survive restarts,
+event streams that replay or name their gaps, and ML evaluations that report a
+null result instead of a lucky one.
 
-### SAMS — Spatial Agentic Management System
+## Work
 
-[Live application](https://sams-agentic-workflow.vercel.app/) · [Portfolio case study](https://salih04.github.io/projects.html)
+**[SAMS reliability core](https://github.com/Salih04/sams-reliability-core)** —
+a curated extract of the reliability layer of a larger private system for LLM
+agent workflows: resumable event delivery over Redis Streams with stream
+epochs and a gap-free replay→live handoff, first-write-wins human approvals,
+fail-closed tenancy, single-use refresh tokens, and a Temporal workflow
+verified on a real server. Each guarantee is checked against real Redis,
+PostgreSQL or Temporal, with negative controls that break it on purpose.
 
-An actively developed, real-time multi-agent orchestration platform that turns a task into an observable workflow across planning, implementation, review, and human approval. Its spatial interface combines a 3D isometric workspace, live agent state, Kanban workflow, and execution logs.
+**[FinanceIQ](https://github.com/Salih04/capstone-financeIQ)** — a reproducible
+walk-forward evaluation harness for ranking BIST equities, with permutation
+nulls, power analysis and planted-defect controls. Its one positive result
+(baseline IC 0.150) turned out to use annual statements before they were
+public; re-evaluated point-in-time it is 0.031 (p = 0.63). Both results are
+kept, with the audit and the registered correction.
 
-Recent engineering work has focused on organization-scoped authorization, single-use refresh-token rotation, immutable run plans and audit evidence, Temporal-backed durable execution, Redis Stream recovery, and fail-closed delivery boundaries. The source repository is currently private; deployment and external-service validation remain separate from repository-level verification.
-
-`Python` `FastAPI` `PostgreSQL + pgvector` `Redis Streams` `Temporal` `LangGraph` `React` `TypeScript` `React Three Fiber` `Docker`
-
-### FinanceIQ — Leakage-Safe Equity Research
-
-[Repository](https://github.com/Salih04/capstone-financeIQ) · [Live research interface](https://capstone-finance-iq.vercel.app/) · [Portfolio case study](https://salih04.github.io/projects.html)
-
-A completed, reproducible T→T+1 equity-research system for BIST equities. It combines validated financial and market data, walk-forward experiments, benchmark-aware evaluation, an explainable research assistant, and a full-stack research terminal.
-
-The project reports its negative result directly: the tested model family did not establish a reliable predictive edge. Recent work strengthened that conclusion with preregistered negative controls, defect-injection checks, frozen evidence, provenance guards, and integrity-accounting workflows—without turning weak or null-consistent findings into investment claims.
-
-`Python` `FastAPI` `PostgreSQL` `pandas` `scikit-learn` `React` `Docker` `Reproducible Research`
-
-## Other Selected Work
-
-| Project | What it demonstrates | Status | Technologies |
-|---|---|---|---|
-| [Parking Space Occupancy](https://github.com/Salih04/ParkingLot_Detection_System_Using_YoloV8) | Parking-space crop classification, debounced occupancy state, streaming dashboards, event storage, and multi-camera orchestration. Trained data and weights are external to the repository. | Functional prototype | Python, YOLOv8, FastAPI, OpenCV, SQLite |
-| [Applied RL — Highway](https://github.com/Salih04/Applied-Reinforcement-Learning-Highway) | DQN training workflow with custom reward shaping, saved checkpoints, reward logs, and qualitative simulation evidence. | Learning project | Python, Stable-Baselines3, Gymnasium |
-| [CLI Task Queue](https://github.com/Salih04/CLI-Task-Queue-with-Priority-Rules) | Priority, dependency, and skip rules implemented with Go concurrency primitives. | Learning project | Go |
-| [Portfolio](https://salih04.github.io/) | Zero-build multilingual portfolio with mirrored project content and static quality checks. | Published | HTML, CSS, JavaScript |
-
-## Current
-
-- Software Engineering graduate from Bahçeşehir University (July 2026)
-- Incoming MSc Data Science student at the University of Basel (Autumn 2026)
-- Former Backend Engineering Intern at Crytek (May 2026 – July 2026)
-- Current focus: reproducible data systems, backend engineering, applied AI, and research infrastructure
-
-## Technical Focus
-
-- **Data and machine learning:** Python, SQL, pandas, scikit-learn, PyTorch, TensorFlow, OpenCV
-- **Backend and distributed systems:** Go, FastAPI, REST APIs, concurrency, event-driven systems, testing
-- **Data infrastructure:** PostgreSQL, pgvector, Redis, SQLite, Docker, CI workflows
-- **Frontend and visualization:** React, TypeScript, React Three Fiber, HTML, CSS, data-oriented interfaces
-- **Engineering practice:** reproducible experiments, validation gates, provenance, code review, security boundaries
+Case studies: [salih04.github.io](https://salih04.github.io/)
 
 ## Experience
 
-**Former Backend Engineering Intern at Crytek** — May 2026 – July 2026
+Backend Engineering Intern, Crytek (May–Jul 2026) — Go services for the live
+backend of *Hunt: Showdown*.
 
-Worked on Go backend code, testing, CI, and collaborative engineering workflows. Public portfolio projects are personal or academic work and are separate from Crytek systems.
+## How I work
 
-## Education
+Built with AI coding agents under a spec → review → CI-gate workflow. I own the
+system architecture, engineering decisions, acceptance criteria and technical
+validation.
 
-- **Incoming MSc Data Science** — University of Basel, Autumn 2026
-- **BSc Software Engineering** — Bahçeşehir University, graduated July 2026
-
-## Contact
-
-[Portfolio](https://salih04.github.io/) · [LinkedIn](https://www.linkedin.com/in/salih-camci/)
+[Portfolio](https://salih04.github.io/) · [LinkedIn](https://www.linkedin.com/in/salih-camci/) · salihcamci04@gmail.com
