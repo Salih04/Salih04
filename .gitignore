@@ -4,8 +4,6 @@
 # Ignore everything under assets by default, then allow only derived, publishable output.
 assets/*
 !assets/svg/
-!assets/generated/
-!assets/data/
 
 # Never publish source imagery or intermediates, wherever they land.
 assets/source-private/
