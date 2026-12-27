@@ -1,40 +1,30 @@
 # Salih Camcı
 
-Backend Engineer — Reliable AI & Data Systems · Basel, Switzerland
-MSc Data Science student, University of Basel
+MSc Data Science student · Backend and data engineering · Basel, Switzerland
 
-I build backends where failure is explicit: workflows that survive restarts,
-event streams that replay or name their gaps, and ML evaluations that report a
-null result instead of a lucky one.
+I study Data Science at the University of Basel (September 2026 to 2028, expected). I finished a BSc in Software Engineering at Bahçeşehir University in Istanbul in July 2026 (3.21/4.00, thesis grade A).
 
-## Work
+I am looking for a working-student job (up to 15 hours a week from mid-March 2027) or a summer internship (June to mid-September 2027) in backend or data engineering. I hold a Swiss B permit (student).
 
-**[SAMS reliability core](https://github.com/Salih04/sams-reliability-core)** —
-a curated extract of the reliability layer of a larger private system for LLM
-agent workflows: resumable event delivery over Redis Streams with stream
-epochs and a gap-free replay→live handoff, first-write-wins human approvals,
-fail-closed tenancy, single-use refresh tokens, and a Temporal workflow
-verified on a real server. Each guarantee is checked against real Redis,
-PostgreSQL or Temporal, with negative controls that break it on purpose.
+![Timeline of my studies, internships and projects from 2022 to 2028, with the roles I am looking for in 2027](assets/svg/timeline.svg)
 
-**[FinanceIQ](https://github.com/Salih04/capstone-financeIQ)** — a reproducible
-walk-forward evaluation harness for ranking BIST equities, with permutation
-nulls, power analysis and planted-defect controls. Its one positive result
-(baseline IC 0.150) turned out to use annual statements before they were
-public; re-evaluated point-in-time it is 0.031 (p = 0.63). Both results are
-kept, with the audit and the registered correction.
+## Projects
 
-Case studies: [salih04.github.io](https://salih04.github.io/)
+**[SAMS](https://github.com/Salih04/sams-reliability-core)** (team of two, since June 2026). A platform where AI agents write and review code and a person approves it. It is deployed but not in use yet. The public repository holds the failure cases, test results and limits of its reliability layer, not the application code.
+
+**[FinanceIQ](https://github.com/Salih04/financeiq-research-code)** (bachelor thesis, grade A, September 2025 to June 2026). Machine learning on Borsa Istanbul stocks. An audit found look-ahead bias, so the original result was withdrawn and re-run point-in-time: IC 0.150 became 0.031 (p = 0.63). The public repository has the code and research design, not the data.
+
+**PIT-Kernel** (MSc research, since October 2026). A point-in-time PostgreSQL database for Borsa Istanbul data. The code stays private until the paper is submitted.
 
 ## Experience
 
-Backend Engineering Intern, Crytek (May–Jul 2026) — Go services for the live
-backend of *Hunt: Showdown*.
+- Backend Engineering Intern, Crytek, May to July 2026. Go, live services of *Hunt: Showdown*.
+- Quality Assurance Intern, Crytek, February to April 2026.
+- Software Developer Intern, PKF Teknoloji, September 2025 to February 2026. C#, SQL Server, Python.
+- Software Engineering Intern, BizMED Sinerji Bilişim, July to August 2025. Delphi, Oracle PL/SQL.
 
 ## How I work
 
-Built with AI coding agents under a spec → review → CI-gate workflow. I own the
-system architecture, engineering decisions, acceptance criteria and technical
-validation.
+AI-assisted development, every change reviewed and tested.
 
-[Portfolio](https://salih04.github.io/) · [LinkedIn](https://www.linkedin.com/in/salih-camci/) · salihcamci04@gmail.com
+[Website](https://salih04.github.io) · [LinkedIn](https://www.linkedin.com/in/salih-camci/) · salihcamci04@gmail.com
